@@ -14,7 +14,7 @@ jobs:
       checks: read
       statuses: read
       actions: read
-    uses: unibrain1/devkit/.github/workflows/dependabot-automerge.yml@7ce2aa0641e45a8cf24c1e821f16318ab4a40e3a # v1.7.1
+    uses: unibrain1/devkit/.github/workflows/dependabot-automerge.yml@d8d3e140e658b0ce64075e60448409f0fee076f6 # v1.8.0
     with:
       # The devkit default list, plus codecov-action, which gets CODECOV_TOKEN.
       exclude: "unibrain1/devkit* anthropics/claude-code-action trufflesecurity/trufflehog dependabot/fetch-metadata docker/* codecov/codecov-action"
