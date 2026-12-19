@@ -11,3 +11,4 @@ backticks. The keys are in
 - deploy: see "Releasing" in CLAUDE.md
 - plans: `docs/plans`
 - release_notes: `docs/releases/{version}.md`
+- private_paths: `docs/plans`
