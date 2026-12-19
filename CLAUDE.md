@@ -58,7 +58,7 @@ cp custom_components/fireboard/<file>.py /Volumes/config/custom_components/fireb
 
 A manual copy makes the files differ from the version that HACS reports. After a test, install the release through HACS again.
 
-<!-- flow:begin rev 4 -->
+<!-- flow:begin rev 5 -->
 ## Developer workflow (flow)
 
 Branches: `main` ← `milestone/vX.Y.Z` ← `issue/NNN-slug`. One PR for each
