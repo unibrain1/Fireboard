@@ -12,3 +12,4 @@ backticks. The keys are in
 - plans: `docs/plans`
 - release_notes: `docs/releases/{version}.md`
 - private_paths: `docs/plans`
+- family: `other`
