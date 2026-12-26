@@ -41,10 +41,10 @@ updates:
     open-pull-requests-limit: 5
     commit-message:
       prefix: "chore(deps):"
-    # A PR that moves the devkit pin merges only at a milestone boundary, so it gets its own group.
+    # A PR that moves the ci pin merges only at a milestone boundary, so it gets its own group.
     groups:
-      devkit:
-        patterns: ["unibrain1/devkit*"]
+      ci:
+        patterns: ["unibrain1/ci*"]
       minor-and-patch:
         patterns:
           - "*"
